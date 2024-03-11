@@ -29,11 +29,17 @@ Os clientes-alvo incluem investidores individuais, traders e consultores finance
 * Principais critérios de qualidade para o produto:
 
 -Precisão dos dados: Deve fornecer dados precisos e atualizados sobre os ativos financeiros, incluindo preços, índices de mercado e dados históricos.
+
 -Análise avançada: Deve oferecer ferramentas de análise avançada, como análise de risco, alocação de ativos e análise técnica, para ajudar os investidores a tomar decisões informadas.
+
 -Usabilidade: Deve ter uma interface intuitiva e fácil de usar, com recursos de personalização para atender às necessidades individuais dos investidores.
+
 -Segurança: Deve garantir a segurança e a privacidade dos dados dos usuários, conforme os padrões de segurança financeira e regulamentações aplicáveis.
+
 -Atualizações e suporte: Deve fornecer atualizações regulares e suporte técnico abrangente para garantir que o produto esteja sempre atualizado e funcione sem problemas.
+
 -Integração: Deve integrar-se facilmente a outras plataformas e serviços financeiros, como corretoras, bancos e ferramentas de contabilidade, para uma experiência de usuário integrada.
+
 -Desempenho: Deve ser capaz de lidar com grandes volumes de dados e usuários simultâneos sem comprometer o desempenho ou a velocidade de resposta.
 
 
