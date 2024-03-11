@@ -7,7 +7,7 @@ Fernanda de Moraes Brazolin
  
 Danilo Rocha
 
-Rapha De Luca
+Raphael De Luca
 
 # TG 1 
 
