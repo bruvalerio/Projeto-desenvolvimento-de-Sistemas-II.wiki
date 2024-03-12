@@ -14,32 +14,57 @@ Raphael De Luca
 ### 1. Cenário de negócio / Concepção:
 
 
-* Problema ou oportunidade percebida:
-No mercado financeiro atual, muitos investidores enfrentam dificuldades na análise e no acompanhamento de seus portfólios de investimento de forma eficiente e integrada. A diversidade de ativos, a volatilidade do mercado e a falta de ferramentas adequadas tornam desafiador para os investidores individuais tomarem decisões informadas e acompanhar o desempenho de seus investimentos.
+* Cenário de Negócio / Concepção:
 
-* Razão ou justificativa para esta demanda:
-Com o crescimento do mercado de investimentos e o aumento do interesse em investimentos pessoais, há uma demanda crescente por ferramentas que ajudem os investidores a gerenciar seus portfólios de forma mais eficaz. Além disso, a complexidade dos mercados financeiros e a quantidade de informações disponíveis tornam essas ferramentas uma necessidade para os investidores que desejam maximizar seus retornos e minimizar os riscos.
+* Problema ou Oportunidade Percebida:
+Há uma demanda crescente por produtos artesanais e exclusivos, mas muitos consumidores enfrentam dificuldades em encontrar esses itens em lojas físicas tradicionais.
 
-* Descrição sucinta do produto de software que será produzido:
-O produto de software será uma plataforma de gestão de investimentos abrangente e intuitiva, projetada para investidores individuais e profissionais financeiros. Ele fornecerá recursos para acompanhar o desempenho de diferentes classes de ativos, análise de risco, monitoramento de notícias e eventos relevantes do mercado, além de ferramentas avançadas de planejamento financeiro e alocação de ativos.
+* Razão ou Justificativa para Esta Demanda: Os consumidores estão cada vez mais valorizando produtos únicos e feitos à mão, buscando experiências de compra personalizadas e autênticas.
 
-* Identificação dos clientes, usuários e demais envolvidos/impactados com o produto:
-Os clientes-alvo incluem investidores individuais, traders e consultores financeiros que desejam melhorar a gestão de seus portfólios e tomar decisões de investimento mais informadas. Os usuários primários do sistema serão os próprios investidores, que usarão a plataforma para monitorar seus investimentos, analisar o desempenho e fazer ajustes em suas estratégias de investimento conforme necessário.
+* Descrição Sucinta do Produto de Software:
+Um aplicativo móvel e uma plataforma online que conectam artesãos e pequenos produtores a consumidores interessados em produtos exclusivos. Os consumidores podem navegar por uma variedade de produtos, desde arte e artesanato até alimentos e itens de decoração, e realizar compras diretamente dos produtores.
 
-* Principais critérios de qualidade para o produto:
+* Clientes, Usuários e Demais Envolvidos/Impactados com o Produto:
 
--Precisão dos dados: Deve fornecer dados precisos e atualizados sobre os ativos financeiros, incluindo preços, índices de mercado e dados históricos.
+* Consumidores interessados em produtos artesanais e exclusivos.
+Artesãos, artistas e pequenos produtores que desejam alcançar uma base de clientes mais ampla.
+Equipe interna responsável pelo desenvolvimento e manutenção da plataforma.
 
--Análise avançada: Deve oferecer ferramentas de análise avançada, como análise de risco, alocação de ativos e análise técnica, para ajudar os investidores a tomar decisões informadas.
+Principais Critérios de Qualidade para o Produto:
 
--Usabilidade: Deve ter uma interface intuitiva e fácil de usar, com recursos de personalização para atender às necessidades individuais dos investidores.
+-Facilidade de Uso: A plataforma deve ser intuitiva e fácil de navegar para consumidores e produtores.
 
--Segurança: Deve garantir a segurança e a privacidade dos dados dos usuários, conforme os padrões de segurança financeira e regulamentações aplicáveis.
+-Variedade de Produtos: Deve haver uma ampla gama de produtos disponíveis para atender aos diferentes interesses dos consumidores.
 
--Atualizações e suporte: Deve fornecer atualizações regulares e suporte técnico abrangente para garantir que o produto esteja sempre atualizado e funcione sem problemas.
+-Confiabilidade: O aplicativo e a plataforma online devem ser estáveis e confiáveis, garantindo uma experiência de usuário consistente.
 
--Integração: Deve integrar-se facilmente a outras plataformas e serviços financeiros, como corretoras, bancos e ferramentas de contabilidade, para uma experiência de usuário integrada.
+-Transparência e Segurança: Deve ser assegurada a segurança dos dados dos usuários e a transparência nas transações.
 
--Desempenho: Deve ser capaz de lidar com grandes volumes de dados e usuários simultâneos sem comprometer o desempenho ou a velocidade de resposta.
+-Suporte ao Cliente: Deve ser oferecido suporte eficaz tanto para consumidores quanto para produtores em caso de dúvidas ou problemas.
 
+Modelo de Caso de Uso:
+
+Identificação dos Casos de Uso de Negócio por Ator:
+
+Consumidor
+Produtor
+Equipe Interna de Desenvolvimento e Suporte
+Descrição Resumida dos Casos de Uso:
+
+Consumidor: Pesquisar, navegar e comprar produtos na plataforma.
+
+Produtor: Criar uma conta, listar produtos, gerenciar inventário e processar pedidos.
+
+Equipe Interna de Desenvolvimento e Suporte: Desenvolver, manter e oferecer suporte técnico à plataforma.
+
+
+* Caso de Uso Crítico/mais Importante do Sistema:
+
+Título: Compra de Produtos
+
+Ator Principal: Consumidor
+
+Descrição: Este caso de uso permite que o consumidor pesquise e navegue pelos produtos disponíveis na plataforma, selecione os itens desejados, adicione-os ao carrinho de compras e finalize a transação, fornecendo informações de pagamento e endereço de entrega.
+
+Diagrama de Caso de Uso UML:
 
