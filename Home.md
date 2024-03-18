@@ -1,13 +1,15 @@
 
 Integrantes do Grupo:
 
-Bruna Sousa Valério
+Bruna Sousa Valério;
 
-Fernanda de Moraes Brazolin
+Fernanda de Moraes Brazolin;
  
-Danilo Rocha
+Danilo Rocha;
 
-Raphael De Luca
+Raphael De Luca;
+
+Yasmim Reis Toledo;
 
 # TG 1 
 
@@ -66,7 +68,7 @@ Ator Principal: Consumidor
 
 Descrição: Este caso de uso permite que o consumidor pesquise e navegue pelos produtos disponíveis na plataforma, selecione os itens desejados, adicione-os ao carrinho de compras e finalize a transação, fornecendo informações de pagamento e endereço de entrega.
 
-### Diagrama de Caso de Uso UML:
+### 1.1 Diagrama de Caso de Uso UML:
 
 
 [diagrama.pdf](https://github.com/bruvalerio/Projeto-desenvolvimento-de-Sistemas-II/files/14566122/diagrama.pdf)
