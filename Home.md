@@ -78,5 +78,9 @@ Descrição: Este caso de uso permite que o consumidor pesquise e navegue pelos 
 ### 1. Modelo de Domínio:
 
 
+### 1.1 Wireframe:
+
+https://www.figma.com/file/pADchZ1WFGxy5uL2tZk7RJ/Ecommerce-Wireframe-Kit-(Community)?type=design&node-id=0%3A1&mode=design&t=XeTQSjmw2SZqkP92-1
+
 
 
