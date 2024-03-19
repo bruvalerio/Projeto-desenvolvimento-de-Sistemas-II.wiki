@@ -73,7 +73,7 @@ Descrição: Este caso de uso permite que o consumidor pesquise e navegue pelos 
 ![image](https://github.com/bruvalerio/Projeto-desenvolvimento-de-Sistemas-II/assets/142839473/2516602c-71ea-464f-802d-5a7dd20dfe18)
 
 
-# TG 2
+# TG 2: Modelagem de negócio e prototipação
 
 ### 1. Modelo de Domínio:
 
