@@ -70,9 +70,13 @@ Descrição: Este caso de uso permite que o consumidor pesquise e navegue pelos 
 
 ### 1.1 Diagrama de Caso de Uso UML:
 
+![image](https://github.com/bruvalerio/Projeto-desenvolvimento-de-Sistemas-II/assets/142839473/2516602c-71ea-464f-802d-5a7dd20dfe18)
+
+
 # TG 2
 
-### 1
+### 1. Modelo de Domínio:
 
-[diagrama.pdf](https://github.com/bruvalerio/Projeto-desenvolvimento-de-Sistemas-II/files/14566122/diagrama.pdf)
+
+
 
