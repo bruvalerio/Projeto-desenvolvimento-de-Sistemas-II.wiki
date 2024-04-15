@@ -119,7 +119,7 @@ https://www.figma.com/file/pADchZ1WFGxy5uL2tZk7RJ/Ecommerce-Wireframe-Kit-(Commu
 
 
 ## Especificação de Requisitos:
-Formalização: 
+### Formalização: 
 ![image](https://github.com/bruvalerio/Projeto-desenvolvimento-de-Sistemas-II/assets/142839473/cce18ece-bfac-4634-9de4-885f7a28a971)
 
 ### Requisitos Funcionais (usando casos de uso):
