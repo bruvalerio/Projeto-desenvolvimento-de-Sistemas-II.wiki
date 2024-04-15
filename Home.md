@@ -86,97 +86,55 @@ Descrição: Este caso de uso permite que o consumidor pesquise e navegue pelos 
 https://www.figma.com/file/pADchZ1WFGxy5uL2tZk7RJ/Ecommerce-Wireframe-Kit-(Community)?type=design&node-id=0%3A1&mode=design&t=XeTQSjmw2SZqkP92-1
 
 
-#TG 3
+# TG 3: Requisitos 
 
--Segurança
-• Toda utilização requer autenticação do usuário.
-• Mensalmente, os usuários devem realizar a alteração da senha de acesso
-ao sistema.
-• Para usuários da gerência, a autenticação deve ser realizada utilizando
-duplo fator de verificação.
-Usabilidade
--Fatores Humanos
-• O cliente será capaz de ver o que está escrito em um grande monitor de
-vídeo do ponto de venda. Dessa forma:
-• O texto deve ser facilmente visível a uma distância de um metro.
-• Cores associadas com formas comuns de daltonismo devem ser
-evitadas.
-• Velocidade, facilidade e processamento isento de erros são de
-importância primordial no processamento de vendas, pois o comprador deseja ir embora rapidamente, senão ele perceberá, de forma menos positiva a experiência de compra (bem como quem está vendendo).
-• O caixa frequentemente está olhando para o cliente ou para os itens que este está comprando, e não para o monitor de vídeo do computador.
-Portanto, sinais e alertas devem ser informados por sons, em vez de
-somente por meios visuais.
+## Levantamento de requisitos:
 
--Confiabilidade
+### 1. Identificação das Partes Interessadas
 
-Facilidade de Recuperação
-Se ocorrer uma falha no uso de um serviço externo (autorização de pagamentos,
-sistema de contabilidade, etc.), tente resolver o problema com uma solução
-local (por exemplo, armazenar e seguir em frente), de modo a poder completar
-uma venda. Aqui, é necessário muito mais análise.
+-Consumidores: Pessoas interessadas em comprar produtos artesanais e exclusivos.
+-Produtores/Artesãos: Indivíduos ou pequenas empresas que criam e vendem produtos artesanais.
+-Equipe de Desenvolvimento e Suporte: Encarregados de desenvolver, manter e oferecer suporte técnico à plataforma.
 
-Desempenho
+### 2. Levantamento de Requisitos Iniciais
+-Requisitos dos Consumidores:
+-Pesquisar Produtos: Capacidade de procurar produtos específicos por categoria, preço, ou palavras-chave.
+-Navegar em Categorias: Visualizar produtos organizados por categorias como arte, alimentos, decoração, etc.
+-Adicionar ao Carrinho: Selecionar produtos e adicioná-los ao carrinho de compras.
+-Checkout: Finalizar a compra com opções de pagamento seguro.
+-Visualizar Histórico de Compras: Acessar o histórico de pedidos anteriores.
+-Receber Notificações: Obter atualizações sobre novos produtos ou promoções.
 
-Conforme mencionado em fatores humanos, os compradores querem
-completar o processamento de uma venda muito rapidamente. Um gargalo em
-potencial é a autorização externa de pagamento. Nosso objetivo é obter uma
-autorização em menos de um minuto, em 90% das vezes.
+-Requisitos dos Produtores:
+-Registro e Gestão de Conta: Criar e gerenciar um perfil na plataforma.
+-Listar Produtos: Adicionar e descrever produtos com fotos e informações detalhadas.
+-Gestão de Inventário: Atualizar a disponibilidade dos produtos.
+-Receber e Gerenciar Pedidos: Visualizar pedidos recebidos e gerenciar seu processamento.
+-Estatísticas de Vendas: Acessar relatórios sobre as vendas e feedback dos consumidores.
 
-Cenário de Negócio / Concepção
-Problema ou Oportunidade Percebida
-
-Há uma demanda crescente por produtos artesanais e exclusivos, mas muitos consumidores enfrentam dificuldades em encontrar esses itens em lojasfísicas tradicionais.
-
-Razão ou Justificativa para Esta Demanda
-
-Os consumidores estão cada vez mais valorizando produtos únicos e feitos à
-mão, buscando experiências de compra personalizadas e autênticas.
-
-Descrição Sucinta do Produto de Software
-
-Um aplicativo móvel e uma plataforma online que conectam artesãos e
-pequenos produtores a consumidores interessados em produtos exclusivos. Os consumidores podem navegar por uma variedade de produtos, desde arte e
-artesanato até alimentos e itens de decoração, e realizar compras diretamente dos produtores.
-
-Clientes, Usuários e Demais Envolvidos/Impactados com o Produto
-
-• Consumidores interessados em produtos artesanais e exclusivos.
-
-• Artesãos, artistas e pequenos produtores que desejam alcançar uma base de clientes mais ampla.
-
-• Equipe interna responsável pelo desenvolvimento e manutenção da
-plataforma.
-
-Principais Critérios de Qualidade para o Produto
-• Facilidade de Uso: A plataforma deve ser intuitiva e fácil de navegar para
-consumidores e produtores.
-• Variedade de Produtos: Deve haver uma ampla gama de produtos
-disponíveis para atender aos diferentes interesses dos consumidores.
-• Confiabilidade: O aplicativo e a plataforma online devem ser estáveis e
-confiáveis, garantindo uma experiência de usuário consistente.
-• Transparência e Segurança: Deve ser assegurada a segurança dos dados
-dos usuários e a transparência nas transações.
-• Suporte ao Cliente: Deve ser oferecido suporte eficaz tanto para
-consumidores quanto para produtores em caso de dúvidas ou problemas.
-Modelo de Caso de Uso
-Identificação dos Casos de Uso de Negócio por Ator
-• Consumidor
-• Produtor
-• Equipe Interna de Desenvolvimento e Suporte
-
-Descrição Resumida dos Casos de Uso
-
-• Consumidor: Pesquisar, navegar e comprar produtos na plataforma.
-• Produtor: Criar uma conta, listar produtos, gerenciar inventário e
-processar pedidos.
-• Equipe Interna de Desenvolvimento e Suporte: Desenvolver, manter e
-oferecer suporte técnico à plataforma.
-Caso de Uso Crítico/mais Importante do Sistema
-Título: Compra de Produtos
-• Ator Principal: Consumidor
-• Descrição: Este caso de uso permite que o consumidor pesquise e navegue pelos produtos disponíveis na plataforma, selecione os itens
-desejados, adicione-os ao carrinho de compras e finalize a transação,
-fornecendo informações de pagamento e endereço de entrega.
+-Requisitos da Equipe de Desenvolvimento e Suporte:
+-Manutenção da Plataforma: Realizar atualizações regulares e correções de bugs.
+-Suporte ao Usuário: Fornecer assistência técnica para usuários e produtores.
+-Monitoramento e Segurança: Implementar e monitorar medidas de segurança para proteger dados de usuários e transações.
 
 
+## Especificação de Requisitos:
+Formalização: 
+![image](https://github.com/bruvalerio/Projeto-desenvolvimento-de-Sistemas-II/assets/142839473/cce18ece-bfac-4634-9de4-885f7a28a971)
 
+### Requisitos Funcionais (usando casos de uso):
+Consumidor: Pesquisar produtos, navegar pelas categorias, adicionar itens ao carrinho, realizar pagamentos, etc.
+Produtor: Registrar-se na plataforma, listar produtos, gerenciar inventário, receber pedidos, etc.
+Equipe de Desenvolvimento e Suporte: Desenvolvimento contínuo, manutenção da plataforma, suporte técnico, etc.
+
+### Requisitos Não Funcionais:
+Usabilidade: Interface intuitiva e responsiva.
+Confiabilidade: Baixa taxa de falhas e backups regulares de dados.
+Desempenho: Tempo de resposta rápido para carregamento de páginas e processamento de transações.
+Segurança: Criptografia de dados sensíveis, autenticação segura.
+Suporte ao Cliente: Canais de suporte eficientes e acessíveis.
+
+### Regras de Negócio:
+Políticas de preço e comissões para os produtores.
+Políticas de devolução e reembolso.
+Regras de envio e manuseio.
