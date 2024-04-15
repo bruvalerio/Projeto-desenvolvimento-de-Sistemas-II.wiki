@@ -119,10 +119,10 @@ https://www.figma.com/file/pADchZ1WFGxy5uL2tZk7RJ/Ecommerce-Wireframe-Kit-(Commu
 
 
 ## Especificação de Requisitos:
-### Formalização: 
+### 1- Formalização: 
 ![image](https://github.com/bruvalerio/Projeto-desenvolvimento-de-Sistemas-II/assets/142839473/cce18ece-bfac-4634-9de4-885f7a28a971)
 
-### Requisitos Funcionais (usando casos de uso):
+### 2- Requisitos Funcionais (usando casos de uso):
 
 Consumidor: Pesquisar produtos, navegar pelas categorias, adicionar itens ao carrinho, realizar pagamentos, etc.
 
@@ -130,7 +130,7 @@ Produtor: Registrar-se na plataforma, listar produtos, gerenciar inventário, re
 
 Equipe de Desenvolvimento e Suporte: Desenvolvimento contínuo, manutenção da plataforma, suporte técnico, etc.
 
-### Requisitos Não Funcionais:
+### 3- Requisitos Não Funcionais:
 
 Usabilidade: Interface intuitiva e responsiva.
 
@@ -142,7 +142,7 @@ Segurança: Criptografia de dados sensíveis, autenticação segura.
 
 Suporte ao Cliente: Canais de suporte eficientes e acessíveis.
 
-### Regras de Negócio:
+### 4- Regras de Negócio:
 
 Políticas de preço e comissões para os produtores.
 
