@@ -129,6 +129,8 @@ Consumidor: Pesquisar produtos, navegar pelas categorias, adicionar itens ao car
 Produtor: Registrar-se na plataforma, listar produtos, gerenciar inventário, receber pedidos, etc.
 
 Equipe de Desenvolvimento e Suporte: Desenvolvimento contínuo, manutenção da plataforma, suporte técnico, etc.
+![ff5c2e24-79b4-4eff-b9e4-5c60381f9af9](https://github.com/bruvalerio/Projeto-desenvolvimento-de-Sistemas-II/assets/129632889/ddab1b7d-e317-4eca-878c-f0d10c16d76b)
+
 
 ### 3- Requisitos Não Funcionais:
 
@@ -149,3 +151,10 @@ Políticas de preço e comissões para os produtores.
 Políticas de devolução e reembolso.
 
 Regras de envio e manuseio.
+
+# TG4
+
+### DIAGRAMA DE SEQUÊNCIA 
+
+![ff5c2e24-79b4-4eff-b9e4-5c60381f9af9](https://github.com/bruvalerio/Projeto-desenvolvimento-de-Sistemas-II/assets/129632889/c8601ba8-6261-47cc-8577-9dfaebee38c8)
+
