@@ -158,3 +158,8 @@ Regras de envio e manuseio.
 
 ![ff5c2e24-79b4-4eff-b9e4-5c60381f9af9](https://github.com/bruvalerio/Projeto-desenvolvimento-de-Sistemas-II/assets/129632889/c8601ba8-6261-47cc-8577-9dfaebee38c8)
 
+### DESCRIÇÃO
+
+O diagrama demonstra que o ator Comprador chama o método AdicionarProduto, sugerindo que a classe Pedido deve ser responsável pela criação dos produtos no pedido. Seguindo o padrão Information Expert, a classe Pedido calcula o valor total e o peso dos produtos por meio dos métodos EnviaValorProdutos e PesoProdutos. Atuando como controlador, a classe Pedido coordena eventos e delega tarefas a FormaPagamento, FormaEnvio e Produto.
+
+A divisão clara de responsabilidades entre diferentes classes evita acoplamento desnecessário. Cada classe é responsável apenas pelas operações de seu domínio, como FormaPagamento processando status de pagamento e Produto ajustando o estoque. Os padrões GRASP ajudam a estruturar o sistema, tornando-o mais eficiente, fácil de manter e expandir.
