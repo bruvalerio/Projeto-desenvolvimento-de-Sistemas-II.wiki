@@ -165,7 +165,7 @@ O diagrama demonstra que o ator Comprador chama o método AdicionarProduto, suge
 A divisão clara de responsabilidades entre diferentes classes evita acoplamento desnecessário. Cada classe é responsável apenas pelas operações de seu domínio, como FormaPagamento processando status de pagamento e Produto ajustando o estoque. Os padrões GRASP ajudam a estruturar o sistema, tornando-o mais eficiente, fácil de manter e expandir.
 
 
-#TG5
+# TG5
 
 ### Diagrama de componentes:
 
@@ -209,5 +209,8 @@ Descrição das Interfaces
 
 - Interface de Carrinho de Compras: 
   - Centraliza as interações de compra, permitindo que o usuário adicione e remova itens, visualize o conteúdo do carrinho e prossiga para a finalização de compras.
+
+![277c1bb3-e680-45e1-b364-8378f83727e3](https://github.com/bruvalerio/Projeto-desenvolvimento-de-Sistemas-II/assets/144183243/665fb452-09b2-4c43-8edc-bbaf59ba8763)
+
 
 
