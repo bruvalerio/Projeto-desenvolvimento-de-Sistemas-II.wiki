@@ -163,3 +163,51 @@ Regras de envio e manuseio.
 O diagrama demonstra que o ator Comprador chama o método AdicionarProduto, sugerindo que a classe Pedido deve ser responsável pela criação dos produtos no pedido. Seguindo o padrão Information Expert, a classe Pedido calcula o valor total e o peso dos produtos por meio dos métodos EnviaValorProdutos e PesoProdutos. Atuando como controlador, a classe Pedido coordena eventos e delega tarefas a FormaPagamento, FormaEnvio e Produto.
 
 A divisão clara de responsabilidades entre diferentes classes evita acoplamento desnecessário. Cada classe é responsável apenas pelas operações de seu domínio, como FormaPagamento processando status de pagamento e Produto ajustando o estoque. Os padrões GRASP ajudam a estruturar o sistema, tornando-o mais eficiente, fácil de manter e expandir.
+
+
+#TG5
+
+### Diagrama de componentes:
+
+Descrição das Conexões e Interfaces
+
+1. Interface do Usuário*
+   - *Conectado a:* Carrinho de Compras
+   - *Motivo:* Permite que os usuários interajam com o sistema, adicionando itens ao carrinho de compras.
+
+2. Gerenciamento de Produtos*
+   - Conectado a: Interface do Usuário e Carrinho de Compras
+   - Motivo: 
+     - Permite que a Interface do Usuário exiba produtos disponíveis para compra.
+     - Conecta-se ao Carrinho de Compras para atualizar as informações de produtos disponíveis.
+
+3. Finalização de Compras
+   - Conectado a: Interface do Usuário
+   - Motivo: Permite que o usuário conclua a compra dos itens no carrinho.
+
+4. Conta do Usuário
+   - Conectado a: Gerenciamento de Produtos
+   - Motivo: Permite que os detalhes do usuário sejam associados aos produtos comprados, armazenando informações como histórico de compras e preferências do usuário.
+
+5. Processamento de Pagamento
+   - Conectado a: Finalização de Compras
+   - Motivo: Processa os pagamentos para os itens que os usuários compraram.
+
+6. Gerenciamento de Pedidos
+   - Conectado a: Processamento de Pagamento
+   - Motivo: Gerencia os pedidos após a confirmação do pagamento, garantindo que os itens sejam preparados e enviados corretamente.
+
+7. Notificação
+   - Conectado a: Gerenciamento de Pedidos
+   - Motivo: Envia notificações para os usuários sobre o status dos seus pedidos, atualizações e outras informações relevantes.
+
+
+Descrição das Interfaces
+
+- Interface do Usuário: 
+  - Permite a interação do usuário com o sistema para adicionar itens ao carrinho de compras, visualizar produtos e finalizar compras.
+
+- Interface de Carrinho de Compras: 
+  - Centraliza as interações de compra, permitindo que o usuário adicione e remova itens, visualize o conteúdo do carrinho e prossiga para a finalização de compras.
+
+
