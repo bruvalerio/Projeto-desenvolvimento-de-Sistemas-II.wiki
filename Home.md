@@ -120,7 +120,7 @@ https://www.figma.com/file/pADchZ1WFGxy5uL2tZk7RJ/Ecommerce-Wireframe-Kit-(Commu
 
 ## Especificação de Requisitos:
 ### 1- Formalização: 
-![image](https://github.com/bruvalerio/Projeto-desenvolvimento-de-Sistemas-II/assets/142839473/cce18ece-bfac-4634-9de4-885f7a28a971)
+
 
 ### 2- Requisitos Funcionais (usando casos de uso):
 
@@ -158,7 +158,7 @@ Regras de envio e manuseio.
 
 ### DIAGRAMA DE SEQUÊNCIA 
 
-![ff5c2e24-79b4-4eff-b9e4-5c60381f9af9](https://github.com/bruvalerio/Projeto-desenvolvimento-de-Sistemas-II/assets/129632889/c8601ba8-6261-47cc-8577-9dfaebee38c8)
+<img width="712" alt="Captura de Tela 2024-05-27 às 23 39 56" src="https://github.com/bruvalerio/Projeto-desenvolvimento-de-Sistemas-II/assets/129632889/6965d3e8-d869-4dd0-b93e-d763ecf20c37">
 
 ### DESCRIÇÃO
 
