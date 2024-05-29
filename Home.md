@@ -130,7 +130,6 @@ Produtor: Registrar-se na plataforma, listar produtos, gerenciar inventário, re
 
 Equipe de Desenvolvimento e Suporte: Desenvolvimento contínuo, manutenção da plataforma, suporte técnico, etc.
 
-<img width="712" alt="Captura de Tela 2024-05-27 às 23 39 56" src="https://github.com/bruvalerio/Projeto-desenvolvimento-de-Sistemas-II/assets/129632889/d5271740-a999-4e55-9632-c07d01ae6149">
 
 
 
