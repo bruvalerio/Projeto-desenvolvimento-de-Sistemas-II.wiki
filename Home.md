@@ -129,7 +129,9 @@ Consumidor: Pesquisar produtos, navegar pelas categorias, adicionar itens ao car
 Produtor: Registrar-se na plataforma, listar produtos, gerenciar inventário, receber pedidos, etc.
 
 Equipe de Desenvolvimento e Suporte: Desenvolvimento contínuo, manutenção da plataforma, suporte técnico, etc.
-![ff5c2e24-79b4-4eff-b9e4-5c60381f9af9](https://github.com/bruvalerio/Projeto-desenvolvimento-de-Sistemas-II/assets/129632889/ddab1b7d-e317-4eca-878c-f0d10c16d76b)
+
+<img width="712" alt="Captura de Tela 2024-05-27 às 23 39 56" src="https://github.com/bruvalerio/Projeto-desenvolvimento-de-Sistemas-II/assets/129632889/d5271740-a999-4e55-9632-c07d01ae6149">
+
 
 
 ### 3- Requisitos Não Funcionais:
@@ -208,9 +210,12 @@ Descrição das Interfaces
   - Permite a interação do usuário com o sistema para adicionar itens ao carrinho de compras, visualizar produtos e finalizar compras.
 
 - Interface de Carrinho de Compras: 
-  - Centraliza as interações de compra, permitindo que o usuário adicione e remova itens, visualize o conteúdo do carrinho e prossiga para a finalização de compras.
+  - Centraliza as interações de compra, permitindo que o usuário adicione e remova itens, visualize o conteúdo do carrinho e prossiga para a finalização de compras
 
-![277c1bb3-e680-45e1-b364-8378f83727e3](https://github.com/bruvalerio/Projeto-desenvolvimento-de-Sistemas-II/assets/144183243/665fb452-09b2-4c43-8edc-bbaf59ba8763)
+<img width="515" alt="Captura de Tela 2024-05-27 às 23 48 47" src="https://github.com/bruvalerio/Projeto-desenvolvimento-de-Sistemas-II/assets/129632889/2c98b422-0290-4492-95bb-1e63ee670f3f">
+.
+
+
 
 
 
